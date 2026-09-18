@@ -4,7 +4,7 @@
 > **Filosofía de Desarrollo:** Funcionalidad > Estabilidad > Mantenibilidad > UX > Performance. Se priorizan cambios quirúrgicos e incrementales sobre reescrituras completas.
 
 
-## 📍 1. Visión del Producto y Contexto
+## 📍  [1. Visión del Producto y Contexto](url)
 ## 🏗️ 2. Arquitectura y Stack Tecnológico
 ## 🔒 3. Seguridad, Autenticación y Matriz de Roles
 ## 📦 4. Detalle de Módulos Operativos
