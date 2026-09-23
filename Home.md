@@ -1,17 +1,21 @@
-# 📚 WIKI & DOCUMENTACIÓN TÉCNICA — CONTROL HUB (Casa del Audio)
+# Inicio
 
-> **Rol del Copiloto:** Senior Frontend Developer + UX Engineer + Technical Product Partner  
-> **Filosofía de Desarrollo:** Funcionalidad > Estabilidad > Mantenibilidad > UX > Performance. Se priorizan cambios quirúrgicos e incrementales sobre reescrituras completas.
+## Propósito del sistema
+Control Hub es un sistema interno desarrollado para la gestión operativa, logística y post-venta de clientes de Casa del Audio[cite: 1].
 
+## Módulos disponibles
+El sistema cuenta con las siguientes áreas funcionales:
+* **Dashboard / Administración:** Visualización de KPIs y configuración del sistema[cite: 1].
+* **Gestión de envíos y clientes:** Control de estados logísticos y comunicación[cite: 1].
+* **Pedidos de mercadería:** Procesamiento de planillas de operaciones[cite: 1].
+* **Seguimiento logístico:** Trazabilidad de paquetes[cite: 1].
+* **Reviews:** Gestión de valoraciones de productos[cite: 1].
+* **Arrepentimiento:** Resolución de cancelaciones y devoluciones[cite: 1].
 
-## 📍  [1. Visión del Producto y Contexto](url)
-## 🏗️ 2. Arquitectura y Stack Tecnológico
-## 🔒 3. Seguridad, Autenticación y Matriz de Roles
-## 📦 4. Detalle de Módulos Operativos
-## 🎨 5. Guía de Estilo y Principios UX
-## 🛠️ 6. Protocolo de Diagnóstico y Mantenimiento (Modo Copiloto)
-## 📜 7. Historial de Revisiones / Bitácora de Cambios
-
-| Fecha | Versión | Cambios Realizados | Responsable |
-| :--- | :--- | :--- | :--- |
-| **Sep 2026** | `v1.0.0` | Consolidación inicial de la estructura SPA, módulos base y sistema de roles con Supabase RLS. | Matias Varela / Copilot |
+## Roles y permisos
+El acceso se gestiona mediante tres niveles de permisos:
+| Rol | Privilegios |
+| :--- | :--- |
+| **viewer** | Únicamente puede consultar información en los distintos módulos[cite: 1]. |
+| **editor** | Puede consultar información y realizar acciones de escritura[cite: 1]. |
+| **admin** | Tiene control total para consultar, escribir, eliminar y administrar usuarios y permisos[cite: 1]. |
